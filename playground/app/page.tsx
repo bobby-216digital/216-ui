@@ -6,6 +6,7 @@ import { FlexSection } from "../../src/FlexSection";
 import { Steps } from "../../src/Steps";
 import { Tabs } from "../../src/Tabs";
 import { Slider } from "../../src/Slider";
+import { Scheduler } from "../../src/Scheduler";
 
 const navItems = [
     {
@@ -138,6 +139,17 @@ export default function ComponentsDevPage() {
             <section>
                 <h2 className="p-4">Slider</h2>
                 <Slider heading="Trusted by Small Businesses and Industry Leaders Alike" items={sliderItems} />
+            </section>
+
+            <section>
+                <h2 className="p-4">Scheduler</h2>
+                <Scheduler
+                    heading="Book a time"
+                    headingLevel="h3"
+                    copy="Pick a 30-minute slot."
+                    title="Booking calendar"
+                    src="https://calendar.google.com/calendar/appointments/schedules/example?gv=true"
+                />
             </section>
         </div>
     );

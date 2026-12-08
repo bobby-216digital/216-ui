@@ -2000,4 +2000,29 @@ summary:focus-visible, [tabindex]:focus-visible {
     max-width: 200px;
 }
 
+/* Scheduler: an embedded third-party booking page (Scheduler.tsx). The frame
+   is white on purpose: Google's booking UI paints its own white page, and a
+   tinted card around it would leave a mismatched edge. */
+.scheduler-heading {
+    margin-bottom: 0.75rem;
+}
+
+.scheduler-copy {
+    margin-bottom: 1.5rem;
+}
+
+.scheduler-frame {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: var(--card-radius);
+    background: var(--primary-bg-color);
+    box-shadow: 0 2px 12px -4px var(--card-shadow-color);
+}
+
+.scheduler-fallback {
+    margin-top: 1rem;
+    font-size: var(--secondary-body-size);
+}
+
 } /* end @layer site */

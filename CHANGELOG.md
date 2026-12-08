@@ -5,6 +5,15 @@ name or default is a breaking change for 216-mono. Stay on 0.x until the site
 has run on the package for a while and the sister brand has consumed it (in
 0.x, a breaking change bumps the minor version).
 
+## 0.4.2
+
+- **New `Scheduler` component:** embeds a third-party booking page (e.g. a
+  Google Calendar appointment schedule) in a lazy-loaded, titled iframe,
+  with an optional heading, lead-in and section `id` (for in-page links),
+  and an always-visible link to open the same page in a new tab. New CSS classes: `.scheduler-heading`,
+  `.scheduler-copy`, `.scheduler-frame`, `.scheduler-fallback`. Nothing
+  existing changes.
+
 ## 0.4.1
 
 - **ContactForm `required` prop:** any combination of the optional fields
